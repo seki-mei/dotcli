@@ -173,6 +173,8 @@ nnoremap \ga :Git add %<CR>
 nnoremap \grss :Git restore --staged %<CR>
 nnoremap \gc :Git commit --verbose %<CR>
 nnoremap \gs :Git status<CR>
+nnoremap \gn <Cmd>Gitsigns nav_hunk next<CR>
+nnoremap \gp <Cmd>Gitsigns nav_hunk prev<CR>
 
 nnoremap <F1> :e ~/obsidian/Hotkeys.md<CR>
 "run script
