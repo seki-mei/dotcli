@@ -356,5 +356,10 @@ noremap L<             <C-w><
 noremap L>             <C-w>>
 
 " fix timeout delay
-inoremap <nowait> <Esc> <Esc>
 vnoremap <nowait> <Esc> <Esc>
+" exit autocompletion
+inoremap <nowait> <expr> <Esc> pumvisible() ? "\<C-e>\<C-w>" : "\<Esc>"
+inoremap <expr> <cr> pumvisible() ? '<c-y>' : '<cr>'
+
+inoremap <expr> <Up> pumvisible() ? '<C-p>' : '<Up>'
+inoremap <expr> <Down> pumvisible() ? '<C-n>' : '<Down>'
