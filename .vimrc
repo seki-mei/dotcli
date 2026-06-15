@@ -224,7 +224,9 @@ vnoremap <C-q>             <Esc>:q<CR>
 " C-z and C-S-z use the same key code, remaping C-S-z would overwrite C-z
  noremap <C-z>         u
 inoremap <C-z>         <C-o>u
- noremap <C-c>         "+y
+vnoremap <C-c>         "+y
+vnoremap <C-x>          "+d
+
 " there are issues when pasting large amounts of text with "+p as a keybind
 nnoremap <C-v>         a<c-r>+
 vnoremap <C-v>         c<C-r>+
@@ -278,7 +280,6 @@ endif
 nnoremap Y             y$
 noremap Z              <C-r>
 noremap <A-v>         <C-q>
-noremap <C-x>          "+d
 " <c-i> is tab in most terminals
 noremap <A-o>         <C-i>
 
