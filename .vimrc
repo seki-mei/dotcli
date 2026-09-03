@@ -82,8 +82,8 @@ let g:surround_no_mappings = 1 " remove default mappings
 let g:vimtex_view_method = 'zathura'
 let g:vimtex_compiler_method = 'latexmk'
 
-command! LatexNew :r ~/paperwork/templates/article.tex | :1d
-command! LatexLetter :r ~/paperwork/templates/letter.tex | :1d
+command! LatexNew :r ~/paperwork/_templates/article.tex | :1d
+command! LatexLetter :r ~/paperwork/_templates/letter.tex | :1d
 
 " ===== cursor
 set scrolloff=999
