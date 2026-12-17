@@ -253,3 +253,9 @@ else
 	figlet "welcome"
 	ls -a
 fi
+
+conda() {
+  unfunction conda
+  eval "$('/home/wotton/.local/share/miniconda3/bin/conda' 'shell.zsh' 'hook')"
+  conda "$@"
+}
