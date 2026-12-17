@@ -87,6 +87,7 @@ command! LatexLetter :r ~/paperwork/_templates/letter.tex | :1d
 
 " ===== cursor
 set scrolloff=999
+set scrolloffpad=1
 set cursorline
 
 " ===== ruler
@@ -254,26 +255,6 @@ inoremap <S-Tab>       <C-d>
 
 if empty($TERMUX_VERSION)
 	nnoremap <C-y>       :%y+<CR>
-endif
-
-" keep line centered in edge cases
-if exists('+scrolloffpad')
-	set scrolloffpad=1
-else
-	augroup VCenterCursor
-	au!
-	au BufEnter,WinEnter,WinNew,VimResized *,*.*
-				\ let &scrolloff=winheight(win_getid())/2
-	augroup END
-
- autocmd CursorMoved * normal! zz
- autocmd InsertEnter * normal! zz
- autocmd ModeChanged [vV\x16]*:* normal! zz
- noremap G             Gzz
- noremap <C-End>       Gzz
- noremap o             o<C-o>zz
- noremap O             O<C-o>zz
- noremap u             uzz
 endif
 
 " OBSIDIAN_VIMRC_START
