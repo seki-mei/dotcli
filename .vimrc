@@ -243,8 +243,8 @@ nnoremap <C-H>         db
 "pageupdown
 noremap <PageUp>       <C-U>
 inoremap <PageUp>      <Esc><C-U>
-noremap <PageDown>     <C-F>
-inoremap <PageDown>    <Esc><C-F>
+noremap <PageDown>     <C-D>
+inoremap <PageDown>    <Esc><C-D>
 
 execute "set <S-Tab>=\e[Z"
 nnoremap <Tab>          >>^
