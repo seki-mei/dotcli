@@ -316,6 +316,8 @@ noremap -              <C-x>
 
 nnoremap gO            moO<Esc>`o
 nnoremap go            moo<Esc>`o
+
+inoremap <C-D>         $$<Left>
 " OBSIDIAN_VIMRC_END
 " insert-mode C-O doesn't work in obsidian
 inoremap <C-Del>       <C-O>dw
@@ -324,7 +326,7 @@ inoremap <C-j>         <C-O><C-Left>
 inoremap <C-l>         <C-O><C-Right>
 inoremap <Home>        <C-O>^
 
-nnoremap <C-L> <C-I>
+nnoremap <C-L>         <C-I>
 
 noremap L              <C-w>
 noremap Li             <C-w>k
