@@ -179,7 +179,7 @@ nnoremap \gp <Cmd>Gitsigns nav_hunk prev<CR>
 
 nnoremap <F1> :e ~/obsidian/Hotkeys.md<CR>
 "run script
-nnoremap <F2> :!%:p<CR>
+" nnoremap <F2> :!%:p<CR>
 "open with default app
 nnoremap <F3> :!xdg-open %<CR>
 "save & render latex
