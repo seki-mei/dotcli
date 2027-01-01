@@ -51,6 +51,12 @@ set termguicolors
 syntax enable
 set background=dark
 
+" ===== split separators
+set fillchars+=vert:┃,stl:━,stlnc:─
+highlight! link VertSplit    GruvboxGray
+highlight! link WinSeparator GruvboxGray
+highlight! link StatusLineNC GruvboxBg4
+
 " ===== vim only
 if !has('nvim')
 	" ===== cursor shapes
@@ -130,7 +136,7 @@ set laststatus=2
 set statusline=%=%t\ %m%r
 if has_key(plugs, 'vim-fugitive')
 		highlight! link GitBranchColor GruvboxGray
-	set statusline=%=%#GitBranchColor#%{FugitiveHead()}%*\ %t\ %m%r
+	set statusline=%=\ %#GitBranchColor#%{FugitiveHead()}%*\ %t\ %m%r
 endif
 augroup StatusLineHighlight
 	autocmd BufEnter,BufWritePost,TextChanged,TextChangedI * call UpdateStatuslineHighlight()
